@@ -43,6 +43,13 @@ jobs:
           unzip -q /tmp/win.zip -d /tmp/win
           find /tmp/win -name faircoind.exe -type f | head -1 | xargs -I{} cp {} bin/win/x64/faircoind.exe
 
+          # Ship FairCoin's COPYING (MIT) next to each bundled faircoind binary
+          curl -fsSL -o COPYING "https://raw.githubusercontent.com/FairCoinOfficial/FairCoin/$TAG/COPYING"
+          head -1 COPYING | grep -q "^Copyright (c) 2009-2015 Bitcoin Developers"
+          for d in bin/linux/x64 bin/mac/arm64 bin/win/x64; do
+            cp COPYING "$d/COPYING"
+          done
+
       - name: Upload faircoind binaries
         uses: actions/upload-artifact@v4
         with:

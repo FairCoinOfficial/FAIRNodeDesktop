@@ -1,6 +1,7 @@
 {
   "name": "fairnode-cli",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "bin": {
     "fairnode": "./src/index.ts"

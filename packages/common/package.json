@@ -1,6 +1,7 @@
 {
   "name": "fairnode-common",
   "private": true,
+  "license": "MIT",
   "module": "src/ipc.ts",
   "type": "module",
   "scripts": {
