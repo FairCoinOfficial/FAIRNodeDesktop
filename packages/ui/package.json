@@ -1,6 +1,7 @@
 {
   "name": "fairnode-ui",
   "private": true,
+  "license": "MIT",
   "module": "src/main.tsx",
   "type": "module",
   "scripts": {

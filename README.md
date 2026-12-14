@@ -14,3 +14,9 @@ Scripts (root):
 Notes:
 - Uses Bun everywhere (`bun`, `bunx`).
 - electron-builder outputs to `dist/`. Extra resources pulled from `resources/bin/<platform>`.
+
+## License
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for the full text.
+
+The bundled `faircoind` binaries are distributed with the FairCoin `COPYING` file (MIT License), placed next to them in the packaged app.
